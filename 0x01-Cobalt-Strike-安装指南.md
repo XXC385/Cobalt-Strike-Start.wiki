@@ -26,7 +26,7 @@ java -version
 
 如图显示则为成功安装
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b8c49de9-542e-43ef-9e46-0be41a126d60/Untitled.png)
+![Untitled](res/b8c49de9-542e-43ef-9e46-0be41a126d60/Untitled.png)
 
 ## 二. 配置服务端
 
