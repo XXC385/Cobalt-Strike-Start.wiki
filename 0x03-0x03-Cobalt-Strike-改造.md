@@ -2,6 +2,7 @@
 
 [![](https://mermaid.ink/img/pako:eNqrVkrOT0lVslJKL0osyFDwCYrJc85PSswpCS4pysxOfTZl58uGBba2dk8XzXvateDlrAlPe_Y_a1iOS1XXgqezdz2d1PNk_7qnS3qfrut82rri2Z7-Z1vm4dDxZM-Mpz3Tnuzd_3zKiid7J79c1aOko5SbWpSbmJkCdFV1TJ6CQoxSSUZqbmqMkhWQmZKalliaUxKjFJNXC1SaWFqSH1yZl6xkVVJUmqqjVFqQkliS6pKZCPRPrpJVWmJOcWotAFftbCg)](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNqrVkrOT0lVslJKL0osyFDwCYrJc85PSswpCS4pysxOfTZl58uGBba2dk8XzXvateDlrAlPe_Y_a1iOS1XXgqezdz2d1PNk_7qnS3qfrut82rri2Z7-Z1vm4dDxZM-Mpz3Tnuzd_3zKiid7J79c1aOko5SbWpSbmJkCdFV1TJ6CQoxSSUZqbmqMkhWQmZKalliaUxKjFJNXC1SaWFqSH1yZl6xkVVJUmqqjVFqQkliS6pKZCPRPrpJVWmJOcWotAFftbCg)
 
+# 优化使用体验
 ## 一. TeamSever 持久化
 
 在我们安装完后，会发现一段时间不使用 SSH 工具会自动断开与 TeamSever 服务器的连接，导致服务端不可用，这时候使用 `screen` 工具实现TeamSever 的持久化
